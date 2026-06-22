@@ -566,7 +566,7 @@ PerfGrp:AddButton({
 })
 
 --// MISC TAB (NAMETAG INTEGRATION)
-local NametagGrp = Tabs.Misc:AddLeftGroupbox("Nametag Spoofer")
+local NametagGrp = Tabs.Misc:AddLeftGroupbox("Nametag Changer")
 
 NametagGrp:AddToggle("Toggle_Nametag", { Text = "Enable Custom Nametag", Default = false })
 NametagGrp:AddInput("Input_Nametag", { Default = "[VIP]", Numeric = false, Finished = false, Text = "Tag Text", Placeholder = "Enter Name..." })
