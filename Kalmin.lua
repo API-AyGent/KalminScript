@@ -237,7 +237,7 @@ InfoGroup:AddDivider()
 InfoGroup:AddButton({
     Text = "Copy YouTube Link",
     Func = function()
-        setclipboard("https://www.youtube.com/channel/UCj_-Y0AkXIHnr4AiaJV8d9g")
+        setclipboard("https://www.youtube.com/@KalminOfficialYT")
         Library:Notify({ Title = "Copied!", Description = "YouTube Link copied to clipboard.", Time = 3 })
     end
 })
