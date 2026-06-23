@@ -202,7 +202,7 @@ end)
 --// ======================================================
 
 local Window = Library:CreateWindow({
-    Title = "[Updated] Kalmin",
+    Title = "[Beta] Kalmin",
     Footer = "version: v0.0.1",
     Icon = 126925031200401,
     NotifySide = "Right",
